@@ -73,7 +73,7 @@ Program pertama kali membaca data dari `tugas.json`. Jika berkas belum tersedia,
 
 ## Kontributor
 
-Setiap anggota perlu menyumbangkan perubahan pada README.md melalui branch dan commit GitHub dengan akun masing-masing. Tautan akun GitHub anggota sudah dicantumkan. NIM dicantumkan pada PDF pengumpulan, bukan README repositori publik.
+Dokumentasi ini disusun untuk menjelaskan program dan identitas kelompok. Tautan akun GitHub anggota dicantumkan di bawah. NIM dicantumkan pada PDF pengumpulan, bukan README repositori publik.
 
 | Nama lengkap | Tautan akun GitHub |
 |---|---|
@@ -87,7 +87,7 @@ Setiap anggota perlu menyumbangkan perubahan pada README.md melalui branch dan c
 
 ## Alur kontribusi GitHub
 
-Maintainer membuat repositori utama, mengundang enam anggota sebagai collaborator, serta meninjau dan menggabungkan pull request. Setiap anggota mengerjakan dokumentasi pada bagian yang ditugaskan dan membuat commit dari akun GitHub miliknya.
+Repositori utama dikelola oleh Project Maintainer. Anggota yang memiliki akses dapat bekerja pada branch terpisah dan mengajukan pull request bila kelompok memilih menggunakan alur tersebut.
 
 1. Mulai dari branch utama yang terbaru:
 
@@ -114,9 +114,9 @@ Maintainer membuat repositori utama, mengundang enam anggota sebagai collaborato
    ```
 
 4. Buat pull request dari branch fitur ke `main`. Diskusikan dan selesaikan konflik README.md bersama anggota. Maintainer menggabungkan pull request setelah memeriksa dokumentasi dan menjalankan program.
-5. Sebelum pengumpulan, pastikan setiap anggota memiliki commit dokumentasi yang dapat dilihat di riwayat repositori.
+5. Sebelum pengumpulan, periksa isi README dan jalankan program dari branch `main`.
 
-### Usulan pembagian penulisan README
+### Pembagian dokumentasi
 
 | Anggota | Bagian dokumentasi |
 |---|---|
@@ -128,7 +128,7 @@ Maintainer membuat repositori utama, mengundang enam anggota sebagai collaborato
 | CHLAUROLYZYA PUTRI AURIL TUUK | Dokumentasi teknis dan diagram alur |
 | RIZKY HARUN | Tabel kontributor dan pemeriksaan format |
 
-Pembagian ini merupakan usulan awal. Pastikan nama Project Maintainer sesuai dengan orang yang benar-benar membuat dan mengelola repositori.
+Tabel ini menunjukkan pembagian bagian dokumentasi dalam README. Project Maintainer yang dicantumkan adalah pemilik akun repositori.
 
 ## Tautan
 
