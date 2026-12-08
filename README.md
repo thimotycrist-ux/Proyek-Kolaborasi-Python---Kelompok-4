@@ -75,15 +75,15 @@ Program pertama kali membaca data dari `tugas.json`. Jika berkas belum tersedia,
 
 Setiap anggota perlu menyumbangkan perubahan pada README.md melalui branch dan commit GitHub dengan akun masing-masing. Ganti teks `Belum diisi` dengan tautan profil GitHub masing-masing. NIM dicantumkan pada PDF pengumpulan, bukan README repositori publik.
 
-| Nama lengkap | NIM | Tautan akun GitHub |
-|---|---|---|
-| THIMOTY CRIST DAWILE | - | Belum diisi |
-| JIFEN AXCEL CHARLOS TEWU | - | Belum diisi |
-| JONATΗAN ADAΜ ΜAURITS WONΤΕ | - | Belum diisi |
-| MARCELLO ARIEL MONTORI | - | Belum diisi |
-| JESTIO JIMNAL OVNER PONGANTUNG | - | Belum diisi |
-| CHLAUROLYZYA PUTRI AURIL TUUK | - | Belum diisi |
-| RIZKY HARUN | - | Belum diisi |
+| Nama lengkap | Tautan akun GitHub |
+|---|---|
+| THIMOTY CRIST DAWILE | Belum diisi |
+| JIFEN AXCEL CHARLOS TEWU | Belum diisi |
+| JONATΗAN ADAΜ ΜAURITS WONΤΕ | Belum diisi |
+| MARCELLO ARIEL MONTORI | Belum diisi |
+| JESTIO JIMNAL OVNER PONGANTUNG | Belum diisi |
+| CHLAUROLYZYA PUTRI AURIL TUUK | Belum diisi |
+| RIZKY HARUN | Belum diisi |
 
 ## Alur kontribusi GitHub
 
