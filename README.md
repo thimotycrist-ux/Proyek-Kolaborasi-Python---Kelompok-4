@@ -116,19 +116,7 @@ Repositori utama dikelola oleh Project Maintainer. Anggota yang memiliki akses d
 4. Buat pull request dari branch fitur ke `main`. Diskusikan dan selesaikan konflik README.md bersama anggota. Maintainer menggabungkan pull request setelah memeriksa dokumentasi dan menjalankan program.
 5. Sebelum pengumpulan, periksa isi README dan jalankan program dari branch `main`.
 
-### Pembagian dokumentasi
-
-| Anggota | Bagian dokumentasi |
-|---|---|
-| THIMOTY CRIST DAWILE (Project Maintainer) | Judul program dan tinjauan akhir |
-| JIFEN AXCEL CHARLOS TEWU | Pendahuluan dan tujuan program |
-| JONATΗAN ADAΜ ΜAURITS WONΤΕ | Daftar fitur utama |
-| MARCELLO ARIEL MONTORI | Panduan instalasi dan persiapan |
-| JESTIO JIMNAL OVNER PONGANTUNG | Panduan menjalankan program |
-| CHLAUROLYZYA PUTRI AURIL TUUK | Dokumentasi teknis dan diagram alur |
-| RIZKY HARUN | Tabel kontributor dan pemeriksaan format |
-
-Tabel ini menunjukkan pembagian bagian dokumentasi dalam README. Project Maintainer yang dicantumkan adalah pemilik akun repositori.
+Project Maintainer mengelola repositori dan memeriksa kelengkapan dokumentasi program sebelum pengumpulan.
 
 ## Tautan
 
