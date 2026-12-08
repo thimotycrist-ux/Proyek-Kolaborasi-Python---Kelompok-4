@@ -73,17 +73,17 @@ Program pertama kali membaca data dari `tugas.json`. Jika berkas belum tersedia,
 
 ## Kontributor
 
-Setiap anggota perlu menyumbangkan perubahan pada README.md melalui branch dan commit GitHub dengan akun masing-masing. Ganti teks `Belum diisi` dengan tautan profil GitHub masing-masing. NIM dicantumkan pada PDF pengumpulan, bukan README repositori publik.
+Setiap anggota perlu menyumbangkan perubahan pada README.md melalui branch dan commit GitHub dengan akun masing-masing. Tautan akun GitHub anggota sudah dicantumkan. NIM dicantumkan pada PDF pengumpulan, bukan README repositori publik.
 
 | Nama lengkap | Tautan akun GitHub |
 |---|---|
-| THIMOTY CRIST DAWILE | Belum diisi |
-| JIFEN AXCEL CHARLOS TEWU | Belum diisi |
-| JONATΗAN ADAΜ ΜAURITS WONΤΕ | Belum diisi |
-| MARCELLO ARIEL MONTORI | Belum diisi |
-| JESTIO JIMNAL OVNER PONGANTUNG | Belum diisi |
-| CHLAUROLYZYA PUTRI AURIL TUUK | Belum diisi |
-| RIZKY HARUN | Belum diisi |
+| THIMOTY CRIST DAWILE | [github.com/thimotycrist-ux](https://github.com/thimotycrist-ux) |
+| JIFEN AXCEL CHARLOS TEWU | [github.com/Jifenaxcelcharlostewu](https://github.com/Jifenaxcelcharlostewu) |
+| JONATΗAN ADAΜ ΜAURITS WONΤΕ | [github.com/morimaurits-rgb](https://github.com/morimaurits-rgb) |
+| MARCELLO ARIEL MONTORI | [github.com/elomontori-lgtm](https://github.com/elomontori-lgtm) |
+| JESTIO JIMNAL OVNER PONGANTUNG | [github.com/jestiopongantung026-jpg](https://github.com/jestiopongantung026-jpg) |
+| CHLAUROLYZYA PUTRI AURIL TUUK | [github.com/chlaurolyzyatuuk026-sketch](https://github.com/chlaurolyzyatuuk026-sketch) |
+| RIZKY HARUN | [github.com/rizkyharun](https://github.com/rizkyharun) |
 
 ## Alur kontribusi GitHub
 
