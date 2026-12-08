@@ -1,68 +1,136 @@
-# Daftar Tugas
+# Daftar Tugas - Proyek Kolaborasi Python Kelompok 4
 
-Daftar Tugas adalah program Python berbasis terminal untuk menambah, melihat, menandai selesai, dan menghapus tugas. Perubahan disimpan otomatis ke `tugas.json` di folder yang sama dengan `main.py`.
+## Judul program
 
-## Menjalankan program
+Daftar Tugas
 
-1. Pastikan Python 3.8 atau lebih baru sudah terpasang. Program hanya memakai pustaka bawaan Python.
-2. Buka terminal di folder yang berisi `main.py`.
-3. Jalankan `python main.py`. Jika peluncur Python untuk Windows tersedia, `py main.py` juga bisa digunakan.
-4. Ketik angka sesuai menu. Untuk menandai selesai atau menghapus tugas, gunakan nomor yang tampil dalam daftar.
+## Pendahuluan
 
-## Kolaborasi GitHub
+Daftar Tugas adalah program berbasis terminal untuk mencatat pekerjaan pribadi. Pengguna dapat menyimpan tugas, melihat statusnya, menandai tugas yang selesai, dan menghapus tugas yang tidak lagi diperlukan. Data tersimpan dalam berkas lokal `tugas.json` di folder program, sehingga tetap tersedia setelah program ditutup.
 
-### Project Maintainer
+## Fitur utama
 
-1. Buat repositori **Public** yang kosong di GitHub. Gunakan URL repositori tersebut untuk mengganti contoh URL pada perintah di bawah.
-2. Buka terminal di folder proyek yang berisi `main.py`, `README.md`, dan `.gitignore`. Perintah berikut membuat repositori lokal di folder tersebut. Ganti nilai nama dan email dengan identitas GitHub sendiri.
+- Menambahkan tugas dengan judul.
+- Menampilkan seluruh tugas beserta statusnya.
+- Menandai tugas sebagai selesai.
+- Menghapus tugas berdasarkan nomor yang ditampilkan.
+- Menyimpan perubahan otomatis ke `tugas.json`.
+- Memvalidasi pilihan menu dan nomor tugas.
+
+## Panduan instalasi dan persiapan
+
+1. Pasang Python 3.8 atau lebih baru.
+2. Pasang Git.
+3. Clone repositori dan masuk ke foldernya:
 
    ```bash
-   git init -b main
-   git config user.name "Nama lengkap Anda"
-   git config user.email "Email yang terhubung ke akun GitHub Anda"
-   git add main.py README.md .gitignore
-   git commit -m "Tambahkan program dasar Daftar Tugas"
-   git remote add origin https://github.com/USERNAME/NAMA-REPO.git
-   git push -u origin main
+   git clone https://github.com/thimotycrist-ux/Proyek-Kolaborasi-Python---Kelompok-4.git
+   cd Proyek-Kolaborasi-Python---Kelompok-4
    ```
 
-3. Undang enam anggota lain sebagai *collaborator*. Maintainer juga mengerjakan satu perubahan kode lewat branch fitur.
+4. Program menggunakan pustaka standar Python, jadi tidak perlu memasang paket tambahan.
 
-Simpan PDF berisi NIM di luar repositori publik. Aturan dalam `.gitignore` menjaga `tugas.json` tetap lokal.
+## Panduan menjalankan program
 
-### Alur untuk setiap anggota
+Dari terminal yang terbuka di folder repositori, jalankan:
 
-1. Terima undangan GitHub, lalu clone repositori dan buka folder hasil clone. Setelah clone pertama, mulai fitur baru dari `main` yang sudah diperbarui dan gunakan nama branch sesuai fitur yang dikerjakan.
+```bash
+python main.py
+```
+
+Di Windows, jika perintah `python` tidak tersedia, gunakan:
+
+```bash
+py main.py
+```
+
+Ikuti angka pada menu. Untuk menandai selesai atau menghapus tugas, masukkan nomor yang terlihat pada daftar. Pilih `0` untuk keluar. Berkas `tugas.json` dibuat otomatis ketika perubahan pertama disimpan.
+
+## Dokumentasi teknis
+
+### Diagram alur
+
+```mermaid
+flowchart TD
+    A([Mulai]) --> B[Muat tugas.json]
+    B --> C[Tampilkan menu]
+    C --> D{Pilihan pengguna}
+    D -->|1 Tambah| E[Masukkan judul]
+    D -->|2 Tampilkan| F[Tampilkan daftar dan status]
+    D -->|3 Selesaikan| G[Pilih nomor tugas]
+    D -->|4 Hapus| H[Pilih nomor tugas]
+    D -->|0 Keluar| I([Selesai])
+    E --> J{Judul valid?}
+    J -->|Ya| K[Simpan perubahan ke tugas.json]
+    J -->|Tidak| C
+    G --> K
+    H --> K
+    K --> C
+    F --> C
+```
+
+Program pertama kali membaca data dari `tugas.json`. Jika berkas belum tersedia, program memulai dengan daftar kosong. Pilihan tambah, tandai selesai, dan hapus memvalidasi masukan sebelum menyimpan perubahan. Setelah setiap tindakan, program kembali ke menu. Pilihan tampilkan hanya membaca dan menampilkan data. Pilihan keluar mengakhiri program.
+
+## Kontributor
+
+Setiap anggota perlu menyumbangkan perubahan pada README.md melalui branch dan commit GitHub dengan akun masing-masing. Ganti teks `Belum diisi` dengan tautan profil GitHub masing-masing. NIM dicantumkan pada PDF pengumpulan, bukan README repositori publik.
+
+| Nama lengkap | NIM | Tautan akun GitHub |
+|---|---|---|
+| THIMOTY CRIST DAWILE | - | Belum diisi |
+| JIFEN AXCEL CHARLOS TEWU | - | Belum diisi |
+| JONATΗAN ADAΜ ΜAURITS WONΤΕ | - | Belum diisi |
+| MARCELLO ARIEL MONTORI | - | Belum diisi |
+| JESTIO JIMNAL OVNER PONGANTUNG | - | Belum diisi |
+| CHLAUROLYZYA PUTRI AURIL TUUK | - | Belum diisi |
+| RIZKY HARUN | - | Belum diisi |
+
+## Alur kontribusi GitHub
+
+Maintainer membuat repositori utama, mengundang enam anggota sebagai collaborator, serta meninjau dan menggabungkan pull request. Setiap anggota mengerjakan dokumentasi pada bagian yang ditugaskan dan membuat commit dari akun GitHub miliknya.
+
+1. Mulai dari branch utama yang terbaru:
 
    ```bash
-   git clone https://github.com/USERNAME/NAMA-REPO.git
-   cd NAMA-REPO
    git switch main
    git pull --ff-only
-   git switch -c fitur/konfirmasi-hapus
    ```
 
-   Maintainer dapat memakai folder proyek yang sudah terhubung ke GitHub dan mulai dari `git switch main`.
-
-2. Di folder hasil clone, atur identitas commit dengan `git config user.name` dan `git config user.email` seperti pada bagian Maintainer. Kerjakan dan uji perubahan dengan `python main.py`. Periksa perubahan dengan `git diff`, lalu simpan setiap bagian yang sudah diuji dalam commit dengan pesan yang jelas. Berikut contoh untuk fitur konfirmasi hapus.
+2. Buat dan pindah ke branch fitur sendiri. Contoh:
 
    ```bash
-   git add main.py
-   git commit -m "Tambahkan konfirmasi sebelum menghapus tugas"
-   git push -u origin fitur/konfirmasi-hapus
+   git switch -c docs/panduan-instalasi
    ```
 
-3. Buka *pull request* dari branch fitur ke `main` dan jelaskan cara menguji perubahan. Setelah ditinjau, Maintainer menggabungkan *pull request* ke `main`. Pilih **Create a merge commit** jika tersedia agar commit anggota tetap tercatat di riwayat `main`.
-4. Sebelum pengumpulan, jalankan kembali program dari `main` terbaru dan periksa apakah riwayat commit menunjukkan kontribusi kode dari setiap anggota.
+   Gunakan nama branch masing-masing anggota atau fitur agar commit dapat ditelusuri.
 
-### Usulan pembagian kontribusi
+3. Edit bagian README.md yang menjadi tanggung jawab, lalu tinjau perubahan:
 
-| Peran | Branch | Perubahan kode |
-| --- | --- | --- |
-| Maintainer | `fitur/ringkasan` | Tampilkan jumlah tugas selesai dan belum selesai di menu. |
-| Anggota 1 | `fitur/validasi-judul` | Batasi panjang judul dan beri pesan jika melebihi batas. |
-| Anggota 2 | `fitur/filter-status` | Beri pilihan untuk melihat tugas selesai atau belum selesai. |
-| Anggota 3 | `fitur/buka-kembali` | Tambahkan opsi mengubah tugas selesai menjadi belum selesai. |
-| Anggota 4 | `fitur/konfirmasi-hapus` | Minta konfirmasi sebelum menghapus tugas. |
-| Anggota 5 | `fitur/ubah-judul` | Tambahkan opsi mengganti judul tugas. |
-| Anggota 6 | `fitur/ekspor` | Tambahkan opsi ekspor daftar tugas ke berkas teks. |
+   ```bash
+   git diff
+   git add README.md
+   git commit -m "Perbarui dokumentasi panduan instalasi"
+   git push -u origin docs/panduan-instalasi
+   ```
+
+4. Buat pull request dari branch fitur ke `main`. Diskusikan dan selesaikan konflik README.md bersama anggota. Maintainer menggabungkan pull request setelah memeriksa dokumentasi dan menjalankan program.
+5. Sebelum pengumpulan, pastikan setiap anggota memiliki commit dokumentasi yang dapat dilihat di riwayat repositori.
+
+### Usulan pembagian penulisan README
+
+| Anggota | Bagian dokumentasi |
+|---|---|
+| THIMOTY CRIST DAWILE (Project Maintainer) | Judul program dan tinjauan akhir |
+| JIFEN AXCEL CHARLOS TEWU | Pendahuluan dan tujuan program |
+| JONATΗAN ADAΜ ΜAURITS WONΤΕ | Daftar fitur utama |
+| MARCELLO ARIEL MONTORI | Panduan instalasi dan persiapan |
+| JESTIO JIMNAL OVNER PONGANTUNG | Panduan menjalankan program |
+| CHLAUROLYZYA PUTRI AURIL TUUK | Dokumentasi teknis dan diagram alur |
+| RIZKY HARUN | Tabel kontributor dan pemeriksaan format |
+
+Pembagian ini merupakan usulan awal. Pastikan nama Project Maintainer sesuai dengan orang yang benar-benar membuat dan mengelola repositori.
+
+## Tautan
+
+- Repositori utama: https://github.com/thimotycrist-ux/Proyek-Kolaborasi-Python---Kelompok-4
+- Dokumentasi program: berkas README.md pada repositori ini
